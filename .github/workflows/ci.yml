@@ -1,0 +1,19 @@
+name: CSE323 tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  linux-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Extract the complete project package
+        run: unzip -q project-source.zip -d "$RUNNER_TEMP"
+      - name: Compile and test
+        run: make -C "$RUNNER_TEMP/deadlock-aware-lock-manager" test
+      - name: Run benchmark
+        run: make -C "$RUNNER_TEMP/deadlock-aware-lock-manager" benchmark
+      - uses: actions/upload-artifact@v4
+        with:
+          name: test-and-benchmark
+          path: ${{ runner.temp }}/deadlock-aware-lock-manager/results/
