@@ -1,3 +1,5 @@
+> **Source package:** Download [project-source.zip](project-source.zip), extract it, then run the commands below from the extracted `deadlock-aware-lock-manager` directory. GitHub Actions automatically extracts and tests the same package.
+
 # Deadlock-Aware Lock Manager
 
 CSE323 operating systems project for Linux. A dynamically loaded C shared library
