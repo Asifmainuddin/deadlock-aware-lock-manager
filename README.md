@@ -88,3 +88,10 @@ so the monitor may miss cycles under some schedules. Thread IDs are cached
 per thread (not fork-safe). A historical risk is a warning, not proof of a
 live deadlock. The internal guard serializes bookkeeping and adds measurable
 overhead. Warning-only operation deliberately avoids unsafe forced unlocking.
+
+
+## Video Demonstration
+
+[Watch the project demonstration on Google Drive](https://drive.google.com/file/d/1NY5OqAt66USqPLKTu6Z3yk0zDXt_KuyN/view?usp=drive_link)
+
+The video introduces the project, walks through the C implementation, demonstrates the test cases, and shows the performance benchmark.
